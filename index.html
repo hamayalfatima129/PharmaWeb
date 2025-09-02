@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pharmacy Store</title>
+    <link rel="icon" href="Favicon.png" type="image/png">
+</head>
+
+<body>
+
+  
+    <div class="sidebar" id="sidebar">
+        <img src="logo.png" alt="Pharmacy Logo" class="logo">
+        <h2>Tanveer's Medix</h2>
+        <p>Healthy Life Pharmacy</p>
+        <div class="social-links">
+            <a href="https://facebook.com" target="_blank">Facebook</a>
+            <a href="https://google.com" target="_blank">Google</a>
+            <a href="https://yahoo.com" target="_blank">Yahoo</a>
+        </div>
+    </div>
+
+    <button id="toggleSidebar" class="toggle-btn">❮</button>
+
+    <header>
+        Welcome to Tanveer's Medix
+    </header>
+    
+
+  
+    <div class="search-cart-container">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <a href="cart.html" class="view-cart">🛒 View Cart</a>
+        <a href="login.html" class="view-cart">Login 👤</a>
+    </div>
+
+
+
+    <div class="content">
+
+      
+        <h2>Painkillers</h2>
+        <p class="price"></p>
+        <div class="product-grid">
+
+            <div class="product">
+                <h3>Paracetamol</h3>
+                <p>Relieves pain and fever.</p>
+                <button class="add-to-cart" data-name="Paracetamol" data-price="50">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Ibuprofen</h3>
+                <p>Reduces inflammation and pain.</p>
+                <button class="add-to-cart" data-name="Ibuprofen" data-price="80">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Aspirin</h3>
+                <p>Pain relief and blood thinner.</p>
+                <button class="add-to-cart" data-name="Aspirin" data-price="60">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Diclofenac</h3>
+                <p>Effective for joint and muscle pain.</p>
+                <button class="add-to-cart" data-name="Diclofenac" data-price="80">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Naproxen</h3>
+                <p>Long-lasting pain relief for arthritis.</p>
+                <button class="add-to-cart" data-name="Naproxen" data-price="90">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Tramadol</h3>
+                <p>Prescription painkiller for severe pain.</p>
+                <button class="add-to-cart" data-name="Tramadol" data-price="80">Add to Cart</button>
+            </div>
+        </div>
+
+       
+        <h2>Antibiotics</h2>
+        <p class="price">₨140 – ₨800 per pack</p>
+        <div class="product-grid">
+            <div class="product">
+                <h3>Amoxicillin</h3>
+                <p>Used for bacterial infections.</p>
+                <button class="add-to-cart" data-name="Amoxicillin" data-price="250">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Azithromycin</h3>
+                <p>Treats respiratory and skin infections.</p>
+                <button class="add-to-cart" data-name="Azithromycin" data-price="200">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Ciprofloxacin</h3>
+                <p>Effective against urinary tract infections.</p>
+                <button class="add-to-cart" data-name="Ciprofloxacin" data-price="250">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Doxycycline</h3>
+                <p>Broad-spectrum antibiotic for many infections.</p>
+                <button class="add-to-cart" data-name="Doxycycline" data-price="280">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Metronidazole</h3>
+                <p>Treats bacterial & parasitic infections.</p>
+                <button class="add-to-cart" data-name="Metronidazole" data-price="300">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Cephalexin</h3>
+                <p>Used for respiratory and skin infections.</p>
+                <button class="add-to-cart" data-name="Cephalexin" data-price="350">Add to Cart</button>
+            </div>
+        </div>
+
+      
+        <h2>Skincare</h2>
+        <div class="product-grid">
+
+            <div class="product">
+                <h3>Moisturizer</h3>
+                <p>Keeps skin soft and hydrated.</p>
+                <p class="price">₨ 898</p>
+                <button class="add-to-cart" data-name="Moisturizer" data-price="898">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Sunscreen SPF 50</h3>
+                <p>Protects skin from harmful UV rays.</p>
+                <p class="price">₨ 1,200</p>
+                <button class="add-to-cart" data-name="Sunscreen" data-price="1,200">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Face Wash</h3>
+                <p>Cleanses dirt and oil from skin.</p>
+                <p class="price">₨ 850</p>
+                <button class="add-to-cart" data-name="Face-wash" data-price="850">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Anti-Acne Cream</h3>
+                <p>Reduces pimples and prevents breakouts.</p>
+                <p class="price">₨ 950</p>
+                <button class="add-to-cart" data-name="Anti-Acne" data-price="950">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Lip Balm</h3>
+                <p>Moisturizes and heals dry lips.</p>
+                <p class="price">₨ 350</p>
+                <button class="add-to-cart" data-name="lip-balm" data-price="350">Add to Cart</button>
+            </div>
+        </div>
+
+       
+        <h2>Baby Care</h2>
+        <div class="product-grid">
+            <div class="product">
+                <h3>Baby Lotion</h3>
+                <p>Gentle care for baby’s sensitive skin.</p>
+                <p class="price">₨ 569</p>
+                <button class="add-to-cart" data-name=" baby-Lotion" data-price="569">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Baby Powder</h3>
+                <p>Prevents rashes and keeps skin fresh.</p>
+                <p class="price">₨ 475</p>
+                <button class="add-to-cart" data-name="baby-powder" data-price="475">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Baby Diapers</h3>
+                <p>Soft and absorbent for all-day comfort.</p>
+                <p class="price">₨ 1,600</p>
+                <button class="add-to-cart" data-name="baby-diapers" data-price="1,600">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Baby Shampoo</h3>
+                <p>Tear-free formula for gentle hair wash.</p>
+                <p class="price">₨ 850</p>
+                <button class="add-to-cart" data-name="baby-shampoo" data-price="850">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Baby Wipes</h3>
+                <p>Soft wipes for baby’s hygiene.</p>
+                <p class="price">₨ 400</p>
+                <button class="add-to-cart" data-name="baby-wipes" data-price="400">Add to Cart</button>
+            </div>
+        </div>
+
+      
+        <h2>Supplements</h2>
+        <div class="product-grid">
+            <div class="product">
+                <h3>Vitamin C</h3>
+                <p>Boosts immunity and energy levels.</p>
+                <p class="price">₨ 500</p>
+                <button class="add-to-cart" data-name="Vitamin C" data-price="500">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Calcium Tablets</h3>
+                <p>Strengthens bones and teeth.</p>
+                <p class="price">₨ 750</p>
+                <button class="add-to-cart" data-name="Calcium Tablets" data-price="750">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Omega-3 Capsules</h3>
+                <p>Supports heart and brain health.</p>
+                <p class="price">₨ 1,200</p>
+                <button class="add-to-cart" data-name="Omega-3" data-price="1,200">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Multivitamins</h3>
+                <p>Daily nutrition support for overall health.</p>
+                <p class="price">₨ 900</p>
+                <button class="add-to-cart" data-name="Multivitamins" data-price="900">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Iron Tablets</h3>
+                <p>Helps prevent and treat anemia.</p>
+                <p class="price">₨ 650</p>
+                <button class="add-to-cart" data-name="Iron Tablets" data-price="650">Add to Cart</button>
+            </div>
+        </div>
+
+       
+        <h2>Hygiene</h2>
+        <div class="product-grid">
+            <div class="product">
+                <h3>Hand Sanitizer</h3>
+                <p>Kills 99.9% of germs instantly.</p>
+                <p class="price">₨ 350</p>
+                <button class="add-to-cart" data-name="Hand Sanitizer" data-price="350">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Antibacterial Soap</h3>
+                <p>Protects against harmful bacteria.</p>
+                <p class="price">₨ 150</p>
+                <button class="add-to-cart" data-name="Antibacterial Soap" data-price="150">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Toothpaste</h3>
+                <p>Keeps teeth strong and healthy.</p>
+                <p class="price">₨ 250</p>
+                <button class="add-to-cart" data-name="Toothpaste" data-price="250">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Mouthwash</h3>
+                <p>Freshens breath and fights cavities.</p>
+                <p class="price">₨ 500</p>
+                <button class="add-to-cart" data-name="Mouthwash" data-price="500">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Facial Tissues</h3>
+                <p>Soft and hygienic disposable tissues.</p>
+                <p class="price">₨ 200</p>
+                <button class="add-to-cart" data-name="Facial Tissues" data-price="200">Add to Cart</button>
+            </div>
+        </div>
+
+       
+        <h2>First Aid</h2>
+        <div class="product-grid">
+            <div class="product">
+                <h3>First Aid Kit</h3>
+                <p>Complete kit for emergencies.</p>
+                <p class="price">₨ 1,000</p>
+                <button class="add-to-cart" data-name="First Aid Kit" data-price="1,000">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Bandages</h3>
+                <p>For cuts and wound protection.</p>
+                <p class="price">₨ 250</p>
+                <button class="add-to-cart" data-name="Bandages" data-price="250">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Antiseptic Solution</h3>
+                <p>Prevents infection in wounds.</p>
+                <p class="price">₨ 400</p>
+                <button class="add-to-cart" data-name="Antiseptic Solution" data-price="400">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Cotton Roll</h3>
+                <p>Soft cotton for medical use.</p>
+                <p class="price">₨ 150</p>
+                <button class="add-to-cart" data-name="Cotton Roll" data-price="150">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Medical Tape</h3>
+                <p>Used to secure bandages and dressings.</p>
+                <p class="price">₨ 180</p>
+                <button class="add-to-cart" data-name="Medical Tape" data-price="180">Add to Cart</button>
+            </div>
+        </div>
+
+    </div>
+
+    </div> 
+    <div id="cart" class="cart">
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+        <p>Total: $<span id="cart-total">0</span></p>
+    </div>
+
+    <script src="node.js"></script>
+</body>
+<footer>
+    <div class="footer-container">
+        <p class="quote">"Your Health, Our Priority – Trusted Care, Every Day."</p>
+        <p>Visit our store on Kundian Road near Tahir Hospital Kundian, Mianwali.</p>
+        <p>&copy; 2025 Tanveer's Medix | All Rights Reserved</p>
+    </div>
+</footer>
+
+
+
+</html>
